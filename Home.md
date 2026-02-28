@@ -34,7 +34,7 @@ This project aims to implement, evaluate, and analyze the **LLM-Guided Reinforce
 
 This repository is used to manage the versioned code, track progress via issues and milestones, and house all project documentation.
 
-* **[Project Plan](Project-Plan.md):** A detailed sprint-by-sprint breakdown of our development timeline and milestones.
+* **[Milestone 1 Plan](https://github.com/yusufakdogan0/Cmpe492-Senior-Project/wiki/Milestone-1-Plan):** A detailed breakdown of our planned development timeline before March 30.
 * **[Code Repository](https://github.com/yusufakdogan0/Cmpe492-Senior-Project):** The main codebase, including environment wrappers, the PPO agent, and LLM API integrations.
 
 ## Reference Papers
