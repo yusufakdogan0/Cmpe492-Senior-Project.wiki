@@ -1,4 +1,4 @@
-## Milestone 1 Plan – An Experimental Evaluation of LLM-Assisted Hierarchical Learning
+## Milestone 1 Plan – An Experimental Evaluation of LLM-Assisted Reinforcement Learning
 
 ### Timeline Overview
 
